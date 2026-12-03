@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  input: "content"
+  input: "content\project_library"
   baseUrl: khunkun-dotcom.github.io/project-library
   ignorePatterns:
     - private
